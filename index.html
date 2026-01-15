@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Green API</title>
+    <link rel="stylesheet" href="style/style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="left">
+            <div class="connection_parameters">
+                <input id="idInstance" placeholder="idInstance">
+                <input id="apiTokenInstance" placeholder="ApiTokenInstance">      
+            </div>
+            <div class="get_info">
+                <button onclick="getSettings()">getSettings</button>
+                <button onclick="getStateInstance()">getStateInstance</button>
+            </div>
+            <div class="send_message">
+                <input id="phone" placeholder="77771234567">
+                <textarea id="message" placeholder="Hello World!"></textarea>
+                <button onclick="sendMessage()">sendMessage</button>
+            </div>
+            <div class="send_file_url">
+                <input id="filePhone" placeholder="77771234567">
+                <input id="fileUrl" placeholder="https://example.com/file.png">
+                <input id="caption" placeholder="Caption (необязательно)">
+                <button onclick="sendFileByUrl()">sendFileByUrl</button>
+            </div>
+        </div>
+
+        <div class="right">
+            <textarea id="response" class="result" readonly></textarea>
+        </div>
+    </div>
+    <script src="script/main.js"></script>
+</body>
+</html>
