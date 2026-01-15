@@ -1,0 +1,53 @@
+.container {
+    display: flex;
+    gap: 20px;
+    padding: 40px;
+}
+
+.left {
+  width: 20%;
+  margin-left: 40px;
+  margin-right: 40px;
+}
+
+.right {
+  width: 30%;
+}
+
+input, textarea, button {
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+.connection_parameters {
+    margin-bottom: 50px;
+}
+
+.get_info {
+    margin-bottom: 50px;
+}
+
+.send_message {
+    margin-bottom: 30px;
+}
+
+.send_file_url {
+    margin-bottom: 30px;
+}
+
+input {
+    height: 35px;
+    border-radius: 5px;
+    padding-left: 5px;
+}
+
+button {
+    height: 35px;
+    border-radius: 5px;
+}
+
+.result {
+    padding: 10px;
+    height: 450px;
+    border-radius: 5px;
+}
